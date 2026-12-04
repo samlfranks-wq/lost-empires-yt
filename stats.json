@@ -1,38 +1,50 @@
 {
   "platform": "youtube",
-  "generated_at": "2026-12-04T17:52:45.637Z",
+  "generated_at": "2026-12-04T20:11:36.311Z",
   "channel": {
     "id": "UCQl8tsRC_XygaNg8Cbu6YWg",
     "title": "Lost Empires",
     "subscribers": 287,
     "total_views": 200150,
-    "video_count": 185
+    "video_count": 186
   },
   "analytics_28d": null,
   "totals": {
     "videos": 30,
-    "views": 34461,
-    "likes": 655,
-    "comments": 36,
-    "like_rate": 1.9
+    "views": 33814,
+    "likes": 631,
+    "comments": 32,
+    "like_rate": 1.87
   },
   "videos": [
     {
+      "id": "8pmTq_hzmtU",
+      "posted_at": "2026-12-04T17:53:16Z",
+      "age_h": 2.31,
+      "title": "Somaliland: The Country Almost Nobody Recognises (Map Explained) #Shorts",
+      "url": "https://youtu.be/8pmTq_hzmtU",
+      "duration": "PT41S",
+      "privacy": "public",
+      "views": 225,
+      "likes": 9,
+      "comments": 1
+    },
+    {
       "id": "I7nn4o-3RyE",
       "posted_at": "2026-12-04T12:12:29Z",
-      "age_h": 5.67,
+      "age_h": 7.99,
       "title": "The African Country Europe Couldn't Conquer: Ethiopia (Map Explained) #Shorts",
       "url": "https://youtu.be/I7nn4o-3RyE",
       "duration": "PT39S",
       "privacy": "public",
-      "views": 642,
+      "views": 1076,
       "likes": 19,
       "comments": 0
     },
     {
       "id": "_9mQvzNuw-w",
       "posted_at": "2026-12-04T07:21:37Z",
-      "age_h": 10.52,
+      "age_h": 12.83,
       "title": "Nigeria Is Not One People: 500+ Languages (Map Explained) #Shorts",
       "url": "https://youtu.be/_9mQvzNuw-w",
       "duration": "PT39S",
@@ -44,19 +56,19 @@
     {
       "id": "_2eAVV21xf4",
       "posted_at": "2026-12-03T16:12:11Z",
-      "age_h": 25.68,
+      "age_h": 27.99,
       "title": "Cameroon Is Two Countries in One (Map Explained) #Shorts",
       "url": "https://youtu.be/_2eAVV21xf4",
       "duration": "PT41S",
       "privacy": "public",
-      "views": 554,
-      "likes": 11,
+      "views": 671,
+      "likes": 15,
       "comments": 1
     },
     {
       "id": "ae4LHJLMR4Q",
       "posted_at": "2026-12-03T11:18:53Z",
-      "age_h": 30.56,
+      "age_h": 32.88,
       "title": "30 Million People With No Country: The Kurds (Map Explained) #Shorts",
       "url": "https://youtu.be/ae4LHJLMR4Q",
       "duration": "PT41S",
@@ -68,31 +80,31 @@
     {
       "id": "VKQ8kHQQKpk",
       "posted_at": "2026-12-02T16:11:56Z",
-      "age_h": 49.68,
+      "age_h": 51.99,
       "title": "Finns Are Not Scandinavian (Map Explained) #Shorts",
       "url": "https://youtu.be/VKQ8kHQQKpk",
       "duration": "PT42S",
       "privacy": "public",
-      "views": 1238,
+      "views": 1245,
       "likes": 20,
       "comments": 1
     },
     {
       "id": "c0GNTvq4dv4",
       "posted_at": "2026-12-02T12:11:49Z",
-      "age_h": 53.68,
+      "age_h": 56,
       "title": "Portuguese Understand Spanish. It Doesn't Work the Other Way (Map Explained) #Shorts",
       "url": "https://youtu.be/c0GNTvq4dv4",
       "duration": "PT43S",
       "privacy": "public",
-      "views": 1317,
+      "views": 1319,
       "likes": 17,
       "comments": 2
     },
     {
       "id": "bTQ83rGQWN4",
       "posted_at": "2026-12-02T06:48:09Z",
-      "age_h": 59.08,
+      "age_h": 61.39,
       "title": "Catalan Is Not Spanish (Map Explained) #Shorts",
       "url": "https://youtu.be/bTQ83rGQWN4",
       "duration": "PT45S",
@@ -104,7 +116,7 @@
     {
       "id": "eQnkqOy-pPY",
       "posted_at": "2026-12-01T20:11:48Z",
-      "age_h": 69.68,
+      "age_h": 72,
       "title": "Chinese Is Not One Language (Map Explained) #Shorts",
       "url": "https://youtu.be/eQnkqOy-pPY",
       "duration": "PT45S",
@@ -116,7 +128,7 @@
     {
       "id": "8rYkps3EZbQ",
       "posted_at": "2026-12-01T12:12:28Z",
-      "age_h": 77.67,
+      "age_h": 79.99,
       "title": "Transylvania Was Not Romanian Until 1918 (Map Explained) #Shorts",
       "url": "https://youtu.be/8rYkps3EZbQ",
       "duration": "PT42S",
@@ -128,7 +140,7 @@
     {
       "id": "Qzri5wM1daw",
       "posted_at": "2026-11-30T20:11:53Z",
-      "age_h": 93.68,
+      "age_h": 96,
       "title": "He Changed Country 4 Times Without Moving House: Alsace (Map Explained) #Shorts",
       "url": "https://youtu.be/Qzri5wM1daw",
       "duration": "PT41S",
@@ -140,7 +152,7 @@
     {
       "id": "KSCHpynSEY0",
       "posted_at": "2026-11-30T16:11:47Z",
-      "age_h": 97.68,
+      "age_h": 100,
       "title": "Only Turkey Recognises This Country: Northern Cyprus (Map Explained) #Shorts",
       "url": "https://youtu.be/KSCHpynSEY0",
       "duration": "PT43S",
@@ -152,7 +164,7 @@
     {
       "id": "eAC6QmCCbFk",
       "posted_at": "2026-11-30T12:11:43Z",
-      "age_h": 101.68,
+      "age_h": 104,
       "title": "Alexander the Great Was Not From North Macedonia (Map Explained) #Shorts",
       "url": "https://youtu.be/eAC6QmCCbFk",
       "duration": "PT44S",
@@ -164,7 +176,7 @@
     {
       "id": "fN5ZNz8r8aE",
       "posted_at": "2026-11-29T20:11:59Z",
-      "age_h": 117.68,
+      "age_h": 119.99,
       "title": "Poland Vanished From the Map for 123 Years (Map Explained) #Shorts",
       "url": "https://youtu.be/fN5ZNz8r8aE",
       "duration": "PT42S",
@@ -176,7 +188,7 @@
     {
       "id": "j5HyD2QFE_M",
       "posted_at": "2026-11-29T16:11:38Z",
-      "age_h": 121.69,
+      "age_h": 124,
       "title": "France Brought Twice the Men to Agincourt. Mud Killed Them. (Battle Breakdown) #Shorts",
       "url": "https://youtu.be/j5HyD2QFE_M",
       "duration": "PT1M10S",
@@ -188,7 +200,7 @@
     {
       "id": "BZPSBDhnajk",
       "posted_at": "2026-11-26T18:57:10Z",
-      "age_h": 190.93,
+      "age_h": 193.24,
       "title": "Most English Words Aren't English (Map Explained) #Shorts",
       "url": "https://youtu.be/BZPSBDhnajk",
       "duration": "PT47S",
@@ -200,7 +212,7 @@
     {
       "id": "tlMsAJE7hSo",
       "posted_at": "2026-11-26T12:11:56Z",
-      "age_h": 197.68,
+      "age_h": 199.99,
       "title": "Northerners Are Closer to Scots Than Londoners (DNA Map) #Shorts",
       "url": "https://youtu.be/tlMsAJE7hSo",
       "duration": "PT51S",
@@ -212,7 +224,7 @@
     {
       "id": "9AwvDT28sZc",
       "posted_at": "2026-11-26T01:44:49Z",
-      "age_h": 208.13,
+      "age_h": 210.45,
       "title": "The First Christian Nation on Earth (Map Explained) #Shorts",
       "url": "https://youtu.be/9AwvDT28sZc",
       "duration": "PT50S",
@@ -224,7 +236,7 @@
     {
       "id": "ilyM31gUwbY",
       "posted_at": "2026-11-25T19:08:28Z",
-      "age_h": 214.74,
+      "age_h": 217.05,
       "title": "Russia Was Named by Vikings (Map Explained) #Shorts",
       "url": "https://youtu.be/ilyM31gUwbY",
       "duration": "PT39S",
@@ -236,7 +248,7 @@
     {
       "id": "cdgz59Jgjzg",
       "posted_at": "2026-11-25T12:11:54Z",
-      "age_h": 221.68,
+      "age_h": 224,
       "title": "Lebanon's Ancestors Weren't Arabs (DNA Map) #Shorts",
       "url": "https://youtu.be/cdgz59Jgjzg",
       "duration": "PT39S",
@@ -248,7 +260,7 @@
     {
       "id": "oT8HgPmlO6w",
       "posted_at": "2026-11-25T02:16:37Z",
-      "age_h": 231.6,
+      "age_h": 233.92,
       "title": "Most French People Couldn't Speak French (Map Explained) #Shorts",
       "url": "https://youtu.be/oT8HgPmlO6w",
       "duration": "PT50S",
@@ -260,7 +272,7 @@
     {
       "id": "B1Se3yBDX3I",
       "posted_at": "2026-11-24T16:11:55Z",
-      "age_h": 241.68,
+      "age_h": 243.99,
       "title": "Gypsies Aren't Egyptian, They Came From India (Map Explained) #Shorts",
       "url": "https://youtu.be/B1Se3yBDX3I",
       "duration": "PT51S",
@@ -272,7 +284,7 @@
     {
       "id": "Fdbq6T2AB9g",
       "posted_at": "2026-11-24T12:11:33Z",
-      "age_h": 245.69,
+      "age_h": 248,
       "title": "300 Spartans Didn't Hold Thermopylae Alone (Map Explained) #Shorts",
       "url": "https://youtu.be/Fdbq6T2AB9g",
       "duration": "PT54S",
@@ -284,7 +296,7 @@
     {
       "id": "esBrt8PGJjs",
       "posted_at": "2026-11-24T02:04:24Z",
-      "age_h": 255.81,
+      "age_h": 258.12,
       "title": "Why Madagascar's People Came From Borneo (Map Explained) #Shorts",
       "url": "https://youtu.be/esBrt8PGJjs",
       "duration": "PT35S",
@@ -296,7 +308,7 @@
     {
       "id": "aVq6eNjjJxE",
       "posted_at": "2026-11-23T20:11:50Z",
-      "age_h": 261.68,
+      "age_h": 264,
       "title": "Basques Were in Spain Before the Spanish (Map Explained) #Shorts",
       "url": "https://youtu.be/aVq6eNjjJxE",
       "duration": "PT46S",
@@ -308,7 +320,7 @@
     {
       "id": "eOrrHP_Pkk8",
       "posted_at": "2026-11-23T12:11:44Z",
-      "age_h": 269.68,
+      "age_h": 272,
       "title": "Why Are There 6x More Irish Abroad? (Map Explained) #Shorts",
       "url": "https://youtu.be/eOrrHP_Pkk8",
       "duration": "PT36S",
@@ -320,7 +332,7 @@
     {
       "id": "4qCH5ZEHog4",
       "posted_at": "2026-11-23T03:58:07Z",
-      "age_h": 277.91,
+      "age_h": 280.22,
       "title": "Most Iraqis Aren't Arabs (Map Explained) #Shorts",
       "url": "https://youtu.be/4qCH5ZEHog4",
       "duration": "PT1M5S",
@@ -332,7 +344,7 @@
     {
       "id": "U3kg0u-7sEg",
       "posted_at": "2026-11-22T17:03:53Z",
-      "age_h": 288.81,
+      "age_h": 291.13,
       "title": "Southern Italy Was Greek First (Map Explained) #Shorts",
       "url": "https://youtu.be/U3kg0u-7sEg",
       "duration": "PT35S",
@@ -344,7 +356,7 @@
     {
       "id": "WgVmPNXsZOY",
       "posted_at": "2026-11-22T12:11:14Z",
-      "age_h": 293.69,
+      "age_h": 296.01,
       "title": "Icelanders' First Mothers Were Irish (DNA Map) #Shorts",
       "url": "https://youtu.be/WgVmPNXsZOY",
       "duration": "PT48S",
@@ -356,7 +368,7 @@
     {
       "id": "je9V6-tcmUc",
       "posted_at": "2026-11-22T03:01:42Z",
-      "age_h": 302.85,
+      "age_h": 305.17,
       "title": "Why Do Hungarians Speak a Siberian Language? (Map Explained) #Shorts",
       "url": "https://youtu.be/je9V6-tcmUc",
       "duration": "PT38S",
@@ -364,18 +376,6 @@
       "views": 1509,
       "likes": 27,
       "comments": 4
-    },
-    {
-      "id": "t5BN5sGXC50",
-      "posted_at": "2026-11-21T16:44:10Z",
-      "age_h": 313.14,
-      "title": "781 Years of Islam, and Spaniards Still Aren't Moors (DNA Map) #Shorts",
-      "url": "https://youtu.be/t5BN5sGXC50",
-      "duration": "PT1M8S",
-      "privacy": "public",
-      "views": 1432,
-      "likes": 37,
-      "comments": 5
     }
   ]
 }
