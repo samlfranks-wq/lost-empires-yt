@@ -25,7 +25,7 @@ import {readFileSync, writeFileSync, existsSync} from 'node:fs';
 import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {
-  loadEnv, getAccessToken, fetchVideo, uploadVideo, setShortThumbnail, buildSnippet, fail, Abort,
+  loadEnv, getAccessToken, fetchVideo, uploadVideo, applyShortThumbnailAfterProcessing, buildSnippet, fail, Abort,
 } from './lib.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -136,15 +136,16 @@ async function main() {
     });
 
     const cover = !it.cover ? null : /^https?:\/\//i.test(it.cover) ? it.cover : join(HERE, it.cover);
-    const t = await setShortThumbnail({token, videoId: video.id, videoBytes: bytes, cover});
-    console.log(t.ok ? `thumbnail set from ${t.source}` : `::warning::thumbnail NOT set on ${video.id}: ${t.skipped}`);
-
-    // Record before anything else so a crash after upload cannot double-post.
+    // Record the upload FIRST (and to disk): the thumbnail wait takes minutes and must never risk a double-post.
     items[idx].posted = new Date().toISOString();
     items[idx].videoId = video.id;
     items[idx].privacy = video.status?.privacyStatus;
     uploaded = video;
+    writeFileSync(QUEUE, JSON.stringify(items, null, 1));
     console.log(`uploaded https://youtube.com/watch?v=${video.id}  (${video.status?.privacyStatus})`);
+
+    // Waits for processing, sets the Shorts cover, verifies. Never throws; thumb_sweep.js retries a miss.
+    await applyShortThumbnailAfterProcessing({token, videoId: video.id, videoBytes: bytes, cover});
     break;
   }
 

@@ -242,6 +242,70 @@ export async function setShortThumbnail({token, videoId, videoBytes, cover}) {
   return {...await putThumbnail({token, videoId, bytes}), source};
 }
 
+// ---- Shorts thumbnail: only AFTER processing, then verify (7 Dec 2026) ----------------
+// thumbnails.set on a Short must come after processingDetails.processingStatus is
+// "succeeded"; earlier, the custom thumbnail "might not be applied". Applied = videos.list
+// snippet.thumbnails.shortsAspectRatio exists. Quota: videos.list = 1 unit, thumbnails.set = 50.
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+export async function getVideoInfo(token, videoId) {
+  const r = await fetch(
+    `https://www.googleapis.com/youtube/v3/videos?part=snippet,processingDetails&id=${videoId}`,
+    {headers: {Authorization: `Bearer ${token}`}}
+  );
+  if (!r.ok) return {error: `videos.list ${r.status} ${(await r.text()).slice(0, 160)}`};
+  const v = (await r.json()).items?.[0];
+  if (!v) return {error: 'video not found'};
+  return {
+    processing: v.processingDetails?.processingStatus,
+    shortsUrl: v.snippet?.thumbnails?.shortsAspectRatio?.url || null,
+  };
+}
+
+export async function waitForProcessing(token, videoId, {
+  everyMs = Number(process.env.THUMB_PROC_POLL_S || 20) * 1000,
+  maxMs = Number(process.env.THUMB_PROC_MAX_MIN || 12) * 60000,
+} = {}) {
+  const end = Date.now() + maxMs;
+  for (;;) {
+    const i = await getVideoInfo(token, videoId);
+    if (i.processing === 'succeeded') return {ok: true, info: i};
+    if (i.processing === 'failed' || i.processing === 'terminated') return {ok: false, reason: `processing ${i.processing}`};
+    if (Date.now() + everyMs > end) return {ok: false, reason: `processing not finished in time (last: ${i.error || i.processing || 'unknown'})`};
+    await sleep(everyMs);
+  }
+}
+
+export async function confirmShortsThumb(token, videoId, {
+  everyMs = 15000,
+  maxMs = Number(process.env.THUMB_VERIFY_MAX_S || 180) * 1000,
+} = {}) {
+  const end = Date.now() + maxMs;
+  for (;;) {
+    const i = await getVideoInfo(token, videoId);
+    if (i.shortsUrl) return i.shortsUrl;
+    if (Date.now() + everyMs > end) return null;
+    await sleep(everyMs);
+  }
+}
+
+// Never throws and never fails the run: the upload already succeeded.
+export async function applyShortThumbnailAfterProcessing({token, videoId, videoBytes, cover}) {
+  try {
+    const w = await waitForProcessing(token, videoId);
+    if (!w.ok) { console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (${w.reason}; sweep will retry)`); return {ok: false}; }
+    const t = await setShortThumbnail({token, videoId, videoBytes, cover});
+    if (!t.ok) { console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (set failed: ${t.skipped})`); return {ok: false}; }
+    const url = await confirmShortsThumb(token, videoId);
+    if (!url) { console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (set ok from ${t.source} but no shortsAspectRatio; sweep will retry)`); return {ok: false}; }
+    console.log(`shorts thumbnail APPLIED ${videoId} ${url}`);
+    return {ok: true, url};
+  } catch (e) {
+    console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (${e.message})`);
+    return {ok: false};
+  }
+}
+
 export async function setThumbnail({token, videoId, url, landscapeOnly = false}) {
   const shape = await coverShape(url, {landscapeOnly});
   if (!shape.ok) return {skipped: `${shape.note}. Make one with map-pipeline/make_thumb2.py and put it in thumbs/.`};
