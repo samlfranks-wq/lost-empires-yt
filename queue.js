@@ -27,6 +27,7 @@ import {fileURLToPath} from 'node:url';
 import {
   loadEnv, getAccessToken, fetchVideo, uploadVideo, applyShortThumbnailAfterProcessing, buildSnippet, fail, Abort,
 } from './lib.js';
+import {sweep} from './thumb_sweep.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const QUEUE = join(HERE, 'queue.json');
@@ -37,6 +38,9 @@ async function main() {
   const items = JSON.parse(readFileSync(QUEUE, 'utf8'));
   const now = new Date();
   const confirm = process.argv.includes('--confirm');
+
+  // 7 Dec: every tick first repairs any recent Short whose 9:16 cover did not take (set before processing finished).
+  if (confirm) { try { await sweep(); } catch (e) { console.log(`::warning::thumb sweep error: ${e.message}`); } }
 
   // Every due item, oldest first - not just the first one. A source URL that has
   // gone 404/403 used to abort the whole run, and because the dead item stayed

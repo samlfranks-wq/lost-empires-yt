@@ -1,4 +1,4 @@
-// Self-healing sweep for Shorts covers. Run at the end of every publisher run.
+// Self-healing sweep for Shorts covers. queue.js calls sweep() at the start of EVERY tick (the workflow file is untouched).
 //
 //   node thumb_sweep.js          re-sets the cover where it is missing
 //   node thumb_sweep.js --dry    prints what it would do, calls thumbnails.set never
@@ -6,23 +6,23 @@
 // For queue items posted in the last SWEEP_DAYS (default 3) that have a videoId and a
 // portrait `cover`: if processing has succeeded and snippet.thumbnails.shortsAspectRatio
 // is absent, the Short is showing YouTube's auto frame, so call thumbnails.set again and
-// verify. Read-only on queue.json (it is never written). Max SWEEP_MAX_SETS (5) sets per run.
+// verify. Read-only on queue.json (it is never written). Max SWEEP_MAX_SETS (2) sets per run.
 // Quota: videos.list = 1 unit (one batched call for all candidates), thumbnails.set = 50,
-// so a worst-case run is 251 units of the 10,000/day default.
+// so a worst-case tick is 101 units of the 10,000/day default.
 // Never fails the run: every problem is a ::warning:: and exit code stays 0.
 
 import './net.js';
 import {readFileSync} from 'node:fs';
 import {dirname, join} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {fileURLToPath, pathToFileURL} from 'node:url';
 import {loadEnv, getAccessToken, coverShape, setShortThumbnail, confirmShortsThumb} from './lib.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DRY = process.argv.includes('--dry');
 const DAYS = Number(process.env.SWEEP_DAYS || 3);
-const MAX_SETS = Number(process.env.SWEEP_MAX_SETS || 5);
+const MAX_SETS = Number(process.env.SWEEP_MAX_SETS || 2);   // 2 per tick keeps the run inside the job's 5 min limit and ~100 quota units
 
-async function main() {
+export async function sweep() {
   const items = JSON.parse(readFileSync(join(HERE, 'queue.json'), 'utf8'));
   const cutoff = Date.now() - DAYS * 86400000;
   const cands = items.filter((it) =>
@@ -54,10 +54,10 @@ async function main() {
     sets++;
     const t = await setShortThumbnail({token, videoId: it.videoId, videoBytes: null, cover: it.cover});
     if (!t.ok) { console.log(`::warning::shorts thumbnail NOT confirmed ${it.videoId} (sweep set failed: ${t.skipped})`); continue; }
-    const url = await confirmShortsThumb(token, it.videoId);
+    const url = await confirmShortsThumb(token, it.videoId, {everyMs: 5000, maxMs: 20000});
     console.log(url ? `shorts thumbnail APPLIED ${it.videoId} ${url} (sweep)`
-                    : `::warning::shorts thumbnail NOT confirmed ${it.videoId} (sweep: set ok, no shortsAspectRatio yet)`);
+                    : `::warning::shorts thumbnail NOT confirmed ${it.videoId} (sweep: set ok, no shortsAspectRatio yet; next tick re-checks)`);
   }
 }
 
-main().catch((e) => console.log(`::warning::thumb sweep error: ${e.message}`));
+if (import.meta.url === pathToFileURL(process.argv[1] || '').href) sweep().catch((e) => console.log(`::warning::thumb sweep error: ${e.message}`));

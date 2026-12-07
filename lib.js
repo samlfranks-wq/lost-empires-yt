@@ -264,7 +264,7 @@ export async function getVideoInfo(token, videoId) {
 
 export async function waitForProcessing(token, videoId, {
   everyMs = Number(process.env.THUMB_PROC_POLL_S || 20) * 1000,
-  maxMs = Number(process.env.THUMB_PROC_MAX_MIN || 12) * 60000,
+  maxMs = Number(process.env.THUMB_PROC_MAX_MIN || 2) * 60000,
 } = {}) {
   const end = Date.now() + maxMs;
   for (;;) {
@@ -278,7 +278,7 @@ export async function waitForProcessing(token, videoId, {
 
 export async function confirmShortsThumb(token, videoId, {
   everyMs = 15000,
-  maxMs = Number(process.env.THUMB_VERIFY_MAX_S || 180) * 1000,
+  maxMs = Number(process.env.THUMB_VERIFY_MAX_S || 30) * 1000,
 } = {}) {
   const end = Date.now() + maxMs;
   for (;;) {
