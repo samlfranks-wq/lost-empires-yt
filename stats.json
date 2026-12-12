@@ -1,98 +1,110 @@
 {
   "platform": "youtube",
-  "generated_at": "2026-12-12T09:22:58.365Z",
+  "generated_at": "2026-12-12T12:11:31.767Z",
   "channel": {
     "id": "UCQl8tsRC_XygaNg8Cbu6YWg",
     "title": "Lost Empires",
     "subscribers": 299,
     "total_views": 229531,
-    "video_count": 208
+    "video_count": 209
   },
   "analytics_28d": null,
   "totals": {
     "videos": 30,
-    "views": 34545,
-    "likes": 548,
-    "comments": 34,
-    "like_rate": 1.59
+    "views": 34234,
+    "likes": 553,
+    "comments": 33,
+    "like_rate": 1.62
   },
   "videos": [
     {
+      "id": "kLJsO7JNipE",
+      "posted_at": "2026-12-12T12:11:12Z",
+      "age_h": 0.01,
+      "title": "Indonesian and Malay Are the Same Language (Map Explained) #Shorts",
+      "url": "https://youtu.be/kLJsO7JNipE",
+      "duration": "PT42S",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": "CXUPUav0dEo",
       "posted_at": "2026-12-12T07:32:15Z",
-      "age_h": 1.85,
+      "age_h": 4.65,
       "title": "Yiddish Is German Written in Hebrew Letters #Shorts",
       "url": "https://youtu.be/CXUPUav0dEo",
       "duration": "PT40S",
       "privacy": "public",
-      "views": 184,
-      "likes": 7,
+      "views": 726,
+      "likes": 25,
       "comments": 0
     },
     {
       "id": "QTclcvwgcuo",
       "posted_at": "2026-12-12T02:22:19Z",
-      "age_h": 7.01,
+      "age_h": 9.82,
       "title": "One King Invented the Korean Alphabet in 1443 #Shorts",
       "url": "https://youtu.be/QTclcvwgcuo",
       "duration": "PT43S",
       "privacy": "public",
-      "views": 84,
-      "likes": 0,
+      "views": 183,
+      "likes": 2,
       "comments": 0
     },
     {
       "id": "Pgb_vsGPlgw",
       "posted_at": "2026-12-11T12:11:25Z",
-      "age_h": 21.19,
+      "age_h": 24,
       "title": "Lithuanian Is the Closest European Language to Sanskrit #Shorts",
       "url": "https://youtu.be/Pgb_vsGPlgw",
       "duration": "PT42S",
       "privacy": "public",
-      "views": 1233,
+      "views": 1266,
       "likes": 21,
       "comments": 2
     },
     {
       "id": "gBIOSw0Pp74",
       "posted_at": "2026-12-11T07:31:14Z",
-      "age_h": 25.86,
+      "age_h": 28.67,
       "title": "Albanian Has No Close Relatives (Map Explained) #Shorts",
       "url": "https://youtu.be/gBIOSw0Pp74",
       "duration": "PT43S",
       "privacy": "public",
-      "views": 1231,
+      "views": 1236,
       "likes": 22,
       "comments": 0
     },
     {
       "id": "BYPXKTbJ8KE",
       "posted_at": "2026-12-11T02:31:45Z",
-      "age_h": 30.85,
+      "age_h": 33.66,
       "title": "English Got the Word 'They' From the Vikings #Shorts",
       "url": "https://youtu.be/BYPXKTbJ8KE",
       "duration": "PT39S",
       "privacy": "public",
-      "views": 1074,
+      "views": 1075,
       "likes": 8,
       "comments": 0
     },
     {
       "id": "nwQEUHYpsdQ",
       "posted_at": "2026-12-10T16:11:34Z",
-      "age_h": 41.19,
+      "age_h": 44,
       "title": "Why Vietnamese Uses the Latin Alphabet (Map Explained) #Shorts",
       "url": "https://youtu.be/nwQEUHYpsdQ",
       "duration": "PT43S",
       "privacy": "public",
-      "views": 253,
+      "views": 260,
       "likes": 3,
       "comments": 0
     },
     {
       "id": "WcM-sa3wXJ8",
       "posted_at": "2026-12-10T12:11:19Z",
-      "age_h": 45.19,
+      "age_h": 48,
       "title": "Bulgarian and Macedonian Are Almost the Same Language #Shorts",
       "url": "https://youtu.be/WcM-sa3wXJ8",
       "duration": "PT46S",
@@ -104,31 +116,31 @@
     {
       "id": "dihLEB3Mevs",
       "posted_at": "2026-12-10T05:35:44Z",
-      "age_h": 51.79,
+      "age_h": 54.6,
       "title": "Sardinian Is the Closest Language to Latin, Not Italian #Shorts",
       "url": "https://youtu.be/dihLEB3Mevs",
       "duration": "PT47S",
       "privacy": "public",
-      "views": 1449,
+      "views": 1458,
       "likes": 35,
       "comments": 0
     },
     {
       "id": "gta2OzcKDWM",
       "posted_at": "2026-12-09T16:11:26Z",
-      "age_h": 65.19,
+      "age_h": 68,
       "title": "Ukrainian Is Closer to Polish Than Russian (Map Explained) #Shorts",
       "url": "https://youtu.be/gta2OzcKDWM",
       "duration": "PT43S",
       "privacy": "public",
-      "views": 1218,
+      "views": 1223,
       "likes": 9,
       "comments": 0
     },
     {
       "id": "KGIxOS4-oCM",
       "posted_at": "2026-12-09T12:11:27Z",
-      "age_h": 69.19,
+      "age_h": 72,
       "title": "Tamil and Hindi Aren't Even Related (Map Explained) #Shorts",
       "url": "https://youtu.be/KGIxOS4-oCM",
       "duration": "PT44S",
@@ -140,19 +152,19 @@
     {
       "id": "Aa3KQed0Ido",
       "posted_at": "2026-12-09T01:13:43Z",
-      "age_h": 80.15,
+      "age_h": 82.96,
       "title": "China Has More Mongols Than Mongolia (Map Explained) #Shorts",
       "url": "https://youtu.be/Aa3KQed0Ido",
       "duration": "PT39S",
       "privacy": "public",
-      "views": 1150,
+      "views": 1151,
       "likes": 11,
       "comments": 0
     },
     {
       "id": "SP0VTXxQuEo",
       "posted_at": "2026-12-08T20:12:02Z",
-      "age_h": 85.18,
+      "age_h": 87.99,
       "title": "One Third of Poland Was Germany Until 1945 (Map Explained) #Shorts",
       "url": "https://youtu.be/SP0VTXxQuEo",
       "duration": "PT41S",
@@ -164,19 +176,19 @@
     {
       "id": "BtIn-JusT50",
       "posted_at": "2026-12-08T12:11:23Z",
-      "age_h": 93.19,
+      "age_h": 96,
       "title": "Pakistan Has More Pashtuns Than Afghanistan (Map Explained) #Shorts",
       "url": "https://youtu.be/BtIn-JusT50",
       "duration": "PT41S",
       "privacy": "public",
-      "views": 1008,
+      "views": 1009,
       "likes": 13,
       "comments": 0
     },
     {
       "id": "JUu2stqFLvA",
       "posted_at": "2026-12-08T04:09:35Z",
-      "age_h": 101.22,
+      "age_h": 104.03,
       "title": "Sicily Was Arab for More Than 200 Years (Map Explained) #Shorts",
       "url": "https://youtu.be/JUu2stqFLvA",
       "duration": "PT43S",
@@ -188,7 +200,7 @@
     {
       "id": "snQPbo_Drh4",
       "posted_at": "2026-12-07T20:11:13Z",
-      "age_h": 109.2,
+      "age_h": 112.01,
       "title": "Iran Has More Azerbaijanis Than Azerbaijan (Map Explained) #Shorts",
       "url": "https://youtu.be/snQPbo_Drh4",
       "duration": "PT42S",
@@ -200,7 +212,7 @@
     {
       "id": "UdcL-P7IR70",
       "posted_at": "2026-12-07T12:11:55Z",
-      "age_h": 117.18,
+      "age_h": 119.99,
       "title": "Turkey Spoke Greek Before It Spoke Turkish (Map Explained) #Shorts",
       "url": "https://youtu.be/UdcL-P7IR70",
       "duration": "PT45S",
@@ -212,7 +224,7 @@
     {
       "id": "RhNKMkE7vW0",
       "posted_at": "2026-12-06T22:18:28Z",
-      "age_h": 131.08,
+      "age_h": 133.88,
       "title": "More Lao Speakers Live in Thailand Than in Laos (Map Explained) #Shorts",
       "url": "https://youtu.be/RhNKMkE7vW0",
       "duration": "PT44S",
@@ -224,7 +236,7 @@
     {
       "id": "aO19TYgblSA",
       "posted_at": "2026-12-06T16:11:29Z",
-      "age_h": 137.19,
+      "age_h": 140,
       "title": "Norwegians, Swedes and Danes Understand Each Other (Map Explained) #Shorts",
       "url": "https://youtu.be/aO19TYgblSA",
       "duration": "PT42S",
@@ -236,7 +248,7 @@
     {
       "id": "_vwQY2fxeS8",
       "posted_at": "2026-12-06T12:11:19Z",
-      "age_h": 141.19,
+      "age_h": 144,
       "title": "4,000 Spanish Words Come From Arabic (Map Explained) #Shorts",
       "url": "https://youtu.be/_vwQY2fxeS8",
       "duration": "PT44S",
@@ -248,7 +260,7 @@
     {
       "id": "qT7_40RBKqo",
       "posted_at": "2026-12-05T17:54:13Z",
-      "age_h": 159.48,
+      "age_h": 162.29,
       "title": "Punjabi: One Language, Two Alphabets (Map Explained) #Shorts",
       "url": "https://youtu.be/qT7_40RBKqo",
       "duration": "PT46S",
@@ -260,19 +272,19 @@
     {
       "id": "WSkODnh8RaM",
       "posted_at": "2026-12-05T12:11:31Z",
-      "age_h": 165.19,
+      "age_h": 168,
       "title": "Turks and Azerbaijanis Understand Each Other Without a Translator (Map Explained) #Shorts",
       "url": "https://youtu.be/WSkODnh8RaM",
       "duration": "PT44S",
       "privacy": "public",
-      "views": 1674,
+      "views": 1672,
       "likes": 21,
       "comments": 0
     },
     {
       "id": "yPhONM105ws",
       "posted_at": "2026-12-05T00:51:08Z",
-      "age_h": 176.53,
+      "age_h": 179.34,
       "title": "100 Million Speak Swahili. Few Grew Up With It (Map Explained) #Shorts",
       "url": "https://youtu.be/yPhONM105ws",
       "duration": "PT39S",
@@ -284,7 +296,7 @@
     {
       "id": "8pmTq_hzmtU",
       "posted_at": "2026-12-04T17:53:16Z",
-      "age_h": 183.5,
+      "age_h": 186.3,
       "title": "Somaliland: The Country Almost Nobody Recognises (Map Explained) #Shorts",
       "url": "https://youtu.be/8pmTq_hzmtU",
       "duration": "PT41S",
@@ -296,7 +308,7 @@
     {
       "id": "I7nn4o-3RyE",
       "posted_at": "2026-12-04T12:12:29Z",
-      "age_h": 189.17,
+      "age_h": 191.98,
       "title": "The African Country Europe Couldn't Conquer: Ethiopia (Map Explained) #Shorts",
       "url": "https://youtu.be/I7nn4o-3RyE",
       "duration": "PT39S",
@@ -308,7 +320,7 @@
     {
       "id": "_9mQvzNuw-w",
       "posted_at": "2026-12-04T07:21:37Z",
-      "age_h": 194.02,
+      "age_h": 196.83,
       "title": "Nigeria Is Not One People: 500+ Languages (Map Explained) #Shorts",
       "url": "https://youtu.be/_9mQvzNuw-w",
       "duration": "PT39S",
@@ -320,7 +332,7 @@
     {
       "id": "_2eAVV21xf4",
       "posted_at": "2026-12-03T16:12:11Z",
-      "age_h": 209.18,
+      "age_h": 211.99,
       "title": "Cameroon Is Two Countries in One (Map Explained) #Shorts",
       "url": "https://youtu.be/_2eAVV21xf4",
       "duration": "PT41S",
@@ -332,7 +344,7 @@
     {
       "id": "ae4LHJLMR4Q",
       "posted_at": "2026-12-03T11:18:53Z",
-      "age_h": 214.07,
+      "age_h": 216.88,
       "title": "30 Million People With No Country: The Kurds (Map Explained) #Shorts",
       "url": "https://youtu.be/ae4LHJLMR4Q",
       "duration": "PT41S",
@@ -344,7 +356,7 @@
     {
       "id": "VKQ8kHQQKpk",
       "posted_at": "2026-12-02T16:11:56Z",
-      "age_h": 233.18,
+      "age_h": 235.99,
       "title": "Finns Are Not Scandinavian (Map Explained) #Shorts",
       "url": "https://youtu.be/VKQ8kHQQKpk",
       "duration": "PT42S",
@@ -356,7 +368,7 @@
     {
       "id": "c0GNTvq4dv4",
       "posted_at": "2026-12-02T12:11:49Z",
-      "age_h": 237.19,
+      "age_h": 240,
       "title": "Portuguese Understand Spanish. It Doesn't Work the Other Way (Map Explained) #Shorts",
       "url": "https://youtu.be/c0GNTvq4dv4",
       "duration": "PT43S",
@@ -364,18 +376,6 @@
       "views": 1366,
       "likes": 18,
       "comments": 2
-    },
-    {
-      "id": "bTQ83rGQWN4",
-      "posted_at": "2026-12-02T06:48:09Z",
-      "age_h": 242.58,
-      "title": "Catalan Is Not Spanish (Map Explained) #Shorts",
-      "url": "https://youtu.be/bTQ83rGQWN4",
-      "duration": "PT45S",
-      "privacy": "public",
-      "views": 1012,
-      "likes": 15,
-      "comments": 1
     }
   ]
 }
