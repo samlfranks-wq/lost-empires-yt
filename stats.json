@@ -1,62 +1,74 @@
 {
   "platform": "youtube",
-  "generated_at": "2026-12-22T16:10:53.442Z",
+  "generated_at": "2026-12-22T20:11:12.969Z",
   "channel": {
     "id": "UCQl8tsRC_XygaNg8Cbu6YWg",
     "title": "Lost Empires",
     "subscribers": 362,
-    "total_views": 277218,
-    "video_count": 237
+    "total_views": 281187,
+    "video_count": 238
   },
   "analytics_28d": null,
   "totals": {
     "videos": 30,
-    "views": 50894,
-    "likes": 921,
-    "comments": 262,
+    "views": 51033,
+    "likes": 925,
+    "comments": 270,
     "like_rate": 1.81
   },
   "videos": [
     {
+      "id": "GBMkJKVnICQ",
+      "posted_at": "2026-12-22T16:38:09Z",
+      "age_h": 3.55,
+      "title": "Australia Lost a War to Emus (The Emu War, 1932) #Shorts",
+      "url": "https://youtu.be/GBMkJKVnICQ",
+      "duration": "PT46S",
+      "privacy": "public",
+      "views": 62,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": "66ty50jafzs",
       "posted_at": "2026-12-22T12:11:38Z",
-      "age_h": 3.99,
+      "age_h": 7.99,
       "title": "Why Is It Called Latin America? (Map Explained) #Shorts",
       "url": "https://youtu.be/66ty50jafzs",
       "duration": "PT44S",
       "privacy": "public",
-      "views": 1012,
+      "views": 1062,
       "likes": 9,
       "comments": 0
     },
     {
       "id": "bKN1j8p6WVw",
       "posted_at": "2026-12-22T00:23:41Z",
-      "age_h": 15.79,
+      "age_h": 19.79,
       "title": "India Is Named After a River in Pakistan (Map Explained) #Shorts",
       "url": "https://youtu.be/bKN1j8p6WVw",
       "duration": "PT37S",
       "privacy": "public",
-      "views": 1126,
+      "views": 1140,
       "likes": 9,
       "comments": 0
     },
     {
       "id": "umqK8d7Tktk",
       "posted_at": "2026-12-21T18:51:11Z",
-      "age_h": 21.33,
+      "age_h": 25.33,
       "title": "The Word Slave Comes From Slav (Map Explained) #Shorts",
       "url": "https://youtu.be/umqK8d7Tktk",
       "duration": "PT36S",
       "privacy": "public",
-      "views": 1096,
+      "views": 1098,
       "likes": 14,
       "comments": 4
     },
     {
       "id": "gliBaYxuCi8",
       "posted_at": "2026-12-21T12:11:29Z",
-      "age_h": 27.99,
+      "age_h": 32,
       "title": "The King Who Crashed the Price of Gold (Mansa Musa, Animated) #Shorts",
       "url": "https://youtu.be/gliBaYxuCi8",
       "duration": "PT45S",
@@ -68,7 +80,7 @@
     {
       "id": "aplu09prnyM",
       "posted_at": "2026-12-21T00:40:09Z",
-      "age_h": 39.51,
+      "age_h": 43.52,
       "title": "The Actress Who Became Empress of Byzantium (Theodora, Animated) #Shorts",
       "url": "https://youtu.be/aplu09prnyM",
       "duration": "PT47S",
@@ -80,7 +92,7 @@
     {
       "id": "nAZePEHOp_c",
       "posted_at": "2026-12-20T16:11:34Z",
-      "age_h": 47.99,
+      "age_h": 51.99,
       "title": "The Ukrainian Slave Who Married the Sultan (Hurrem, Animated) #Shorts",
       "url": "https://youtu.be/nAZePEHOp_c",
       "duration": "PT53S",
@@ -92,7 +104,7 @@
     {
       "id": "bNmFDk9dGco",
       "posted_at": "2026-12-20T12:11:26Z",
-      "age_h": 51.99,
+      "age_h": 56,
       "title": "From Floating Brothel to Pirate Queen (Zheng Yi Sao, Animated) #Shorts",
       "url": "https://youtu.be/bNmFDk9dGco",
       "duration": "PT51S",
@@ -104,31 +116,31 @@
     {
       "id": "QaCNhC88A-A",
       "posted_at": "2026-12-20T02:45:10Z",
-      "age_h": 61.43,
+      "age_h": 65.43,
       "title": "The Concubine Who Became Emperor of China (Wu Zetian, Animated) #Shorts",
       "url": "https://youtu.be/QaCNhC88A-A",
       "duration": "PT53S",
       "privacy": "public",
-      "views": 185,
+      "views": 188,
       "likes": 5,
       "comments": 0
     },
     {
       "id": "fsT8GAdCA-c",
       "posted_at": "2026-12-19T16:11:46Z",
-      "age_h": 71.99,
+      "age_h": 75.99,
       "title": "India Has More English Speakers Than Britain (Map Explained) #Shorts",
       "url": "https://youtu.be/fsT8GAdCA-c",
       "duration": "PT46S",
       "privacy": "public",
-      "views": 1175,
+      "views": 1181,
       "likes": 21,
       "comments": 12
     },
     {
       "id": "kXy4i0vn8dc",
       "posted_at": "2026-12-19T12:11:37Z",
-      "age_h": 75.99,
+      "age_h": 79.99,
       "title": "There Are More Lebanese in Brazil Than in Lebanon (Map Explained) #Shorts",
       "url": "https://youtu.be/kXy4i0vn8dc",
       "duration": "PT55S",
@@ -140,19 +152,19 @@
     {
       "id": "0L05WRZANgM",
       "posted_at": "2026-12-19T00:56:14Z",
-      "age_h": 87.24,
+      "age_h": 91.25,
       "title": "Scots Is a Language, Not an Accent (Map Explained) #Shorts",
       "url": "https://youtu.be/0L05WRZANgM",
       "duration": "PT51S",
       "privacy": "public",
-      "views": 1311,
+      "views": 1314,
       "likes": 25,
       "comments": 2
     },
     {
       "id": "JZYLdc-SOog",
       "posted_at": "2026-12-18T19:36:23Z",
-      "age_h": 92.58,
+      "age_h": 96.58,
       "title": "Icelanders Can Read 800-Year-Old Books (Map Explained) #Shorts",
       "url": "https://youtu.be/JZYLdc-SOog",
       "duration": "PT49S",
@@ -164,31 +176,31 @@
     {
       "id": "Ua0yq8s0dH8",
       "posted_at": "2026-12-18T12:11:33Z",
-      "age_h": 99.99,
+      "age_h": 103.99,
       "title": "Why Every Arab Understands Egyptian Arabic (Map Explained) #Shorts",
       "url": "https://youtu.be/Ua0yq8s0dH8",
       "duration": "PT47S",
       "privacy": "public",
-      "views": 28463,
-      "likes": 584,
-      "comments": 198
+      "views": 29696,
+      "likes": 616,
+      "comments": 205
     },
     {
       "id": "dCpDMRn-7GY",
       "posted_at": "2026-12-18T01:24:22Z",
-      "age_h": 110.78,
+      "age_h": 114.78,
       "title": "Thai and Lao Are Almost the Same Language (Map Explained) #Shorts",
       "url": "https://youtu.be/dCpDMRn-7GY",
       "duration": "PT50S",
       "privacy": "public",
-      "views": 1231,
+      "views": 1233,
       "likes": 16,
-      "comments": 7
+      "comments": 8
     },
     {
       "id": "jjfucFSOqdQ",
       "posted_at": "2026-12-17T19:38:19Z",
-      "age_h": 116.54,
+      "age_h": 120.55,
       "title": "Bangladesh Began With a Fight Over a Language (Map Explained) #Shorts",
       "url": "https://youtu.be/jjfucFSOqdQ",
       "duration": "PT52S",
@@ -200,7 +212,7 @@
     {
       "id": "TolAuw5M3YM",
       "posted_at": "2026-12-17T12:11:16Z",
-      "age_h": 123.99,
+      "age_h": 128,
       "title": "Afghanistan Has More Tajiks Than Tajikistan (Map Explained) #Shorts",
       "url": "https://youtu.be/TolAuw5M3YM",
       "duration": "PT47S",
@@ -212,7 +224,7 @@
     {
       "id": "8EqUqHPTZQI",
       "posted_at": "2026-12-16T16:11:30Z",
-      "age_h": 143.99,
+      "age_h": 148,
       "title": "Some Families Still Speak the Spanish of 1492 (Map Explained) #Shorts",
       "url": "https://youtu.be/8EqUqHPTZQI",
       "duration": "PT59S",
@@ -224,7 +236,7 @@
     {
       "id": "kiMKKRa94aQ",
       "posted_at": "2026-12-16T08:29:17Z",
-      "age_h": 151.69,
+      "age_h": 155.7,
       "title": "Basque Has No Relatives At All (Map Explained) #Shorts",
       "url": "https://youtu.be/kiMKKRa94aQ",
       "duration": "PT47S",
@@ -236,7 +248,7 @@
     {
       "id": "txUXJkK_Roc",
       "posted_at": "2026-12-16T04:15:47Z",
-      "age_h": 155.92,
+      "age_h": 159.92,
       "title": "Papua New Guinea Has 840 Languages (Map Explained) #Shorts",
       "url": "https://youtu.be/txUXJkK_Roc",
       "duration": "PT44S",
@@ -248,7 +260,7 @@
     {
       "id": "twzi3NpDrmE",
       "posted_at": "2026-12-15T16:11:07Z",
-      "age_h": 168,
+      "age_h": 172,
       "title": "Haitian Creole Isn't French (Map Explained) #Shorts",
       "url": "https://youtu.be/twzi3NpDrmE",
       "duration": "PT44S",
@@ -260,7 +272,7 @@
     {
       "id": "hSQC_3hBaAo",
       "posted_at": "2026-12-15T11:55:27Z",
-      "age_h": 172.26,
+      "age_h": 176.26,
       "title": "Sinhala Is Closer to Hindi Than to Tamil (Map Explained) #Shorts",
       "url": "https://youtu.be/hSQC_3hBaAo",
       "duration": "PT45S",
@@ -272,7 +284,7 @@
     {
       "id": "tE-PPsbR48I",
       "posted_at": "2026-12-15T06:30:14Z",
-      "age_h": 177.68,
+      "age_h": 181.68,
       "title": "Maori and Hawaiian Are Almost the Same Language (Map Explained) #Shorts",
       "url": "https://youtu.be/tE-PPsbR48I",
       "duration": "PT45S",
@@ -284,7 +296,7 @@
     {
       "id": "gp48V3RYnjs",
       "posted_at": "2026-12-14T12:11:33Z",
-      "age_h": 195.99,
+      "age_h": 199.99,
       "title": "Turkey Changed Its Alphabet in Months (Map Explained) #Shorts",
       "url": "https://youtu.be/gp48V3RYnjs",
       "duration": "PT41S",
@@ -296,7 +308,7 @@
     {
       "id": "h8UWOThTcNk",
       "posted_at": "2026-12-14T05:31:13Z",
-      "age_h": 202.66,
+      "age_h": 206.67,
       "title": "Romanian Was Written in Cyrillic (Map Explained) #Shorts",
       "url": "https://youtu.be/h8UWOThTcNk",
       "duration": "PT48S",
@@ -308,7 +320,7 @@
     {
       "id": "PHMgU4LtEVw",
       "posted_at": "2026-12-14T00:45:34Z",
-      "age_h": 207.42,
+      "age_h": 211.43,
       "title": "North and South Korea Are Splitting Into Two Languages (Map Explained) #Shorts",
       "url": "https://youtu.be/PHMgU4LtEVw",
       "duration": "PT40S",
@@ -320,7 +332,7 @@
     {
       "id": "HDhSmwoiqAA",
       "posted_at": "2026-12-13T12:11:33Z",
-      "age_h": 219.99,
+      "age_h": 223.99,
       "title": "Okinawa Has Its Own Language (Map Explained) #Shorts",
       "url": "https://youtu.be/HDhSmwoiqAA",
       "duration": "PT40S",
@@ -332,7 +344,7 @@
     {
       "id": "6K9Nzdxs4Xs",
       "posted_at": "2026-12-13T05:53:32Z",
-      "age_h": 226.29,
+      "age_h": 230.29,
       "title": "The Inca Language Is Still Spoken by 8 Million People (Map Explained) #Shorts",
       "url": "https://youtu.be/6K9Nzdxs4Xs",
       "duration": "PT41S",
@@ -344,7 +356,7 @@
     {
       "id": "-CXwQwrYvpw",
       "posted_at": "2026-12-13T01:05:27Z",
-      "age_h": 231.09,
+      "age_h": 235.1,
       "title": "Most Paraguayans Speak a Native Language (Map Explained) #Shorts",
       "url": "https://youtu.be/-CXwQwrYvpw",
       "duration": "PT42S",
@@ -356,7 +368,7 @@
     {
       "id": "kLJsO7JNipE",
       "posted_at": "2026-12-12T12:11:12Z",
-      "age_h": 243.99,
+      "age_h": 248,
       "title": "Indonesian and Malay Are the Same Language (Map Explained) #Shorts",
       "url": "https://youtu.be/kLJsO7JNipE",
       "duration": "PT42S",
@@ -364,18 +376,6 @@
       "views": 1201,
       "likes": 8,
       "comments": 2
-    },
-    {
-      "id": "CXUPUav0dEo",
-      "posted_at": "2026-12-12T07:32:15Z",
-      "age_h": 248.64,
-      "title": "Yiddish Is German Written in Hebrew Letters #Shorts",
-      "url": "https://youtu.be/CXUPUav0dEo",
-      "duration": "PT40S",
-      "privacy": "public",
-      "views": 1236,
-      "likes": 28,
-      "comments": 0
     }
   ]
 }
