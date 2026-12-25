@@ -1,110 +1,110 @@
 {
   "platform": "youtube",
-  "generated_at": "2026-12-25T16:11:55.316Z",
+  "generated_at": "2026-12-25T20:11:00.873Z",
   "channel": {
     "id": "UCQl8tsRC_XygaNg8Cbu6YWg",
     "title": "Lost Empires",
-    "subscribers": 388,
+    "subscribers": 390,
     "total_views": 308703,
     "video_count": 247
   },
   "analytics_28d": null,
   "totals": {
     "videos": 30,
-    "views": 68282,
-    "likes": 1222,
-    "comments": 338,
-    "like_rate": 1.79
+    "views": 70249,
+    "likes": 1248,
+    "comments": 348,
+    "like_rate": 1.78
   },
   "videos": [
     {
       "id": "_SeU4DsE1iA",
       "posted_at": "2026-12-25T16:11:37Z",
-      "age_h": 0.01,
+      "age_h": 3.99,
       "title": "Ethiopia's Language Is a Cousin of Hebrew and Arabic #Shorts",
       "url": "https://youtu.be/_SeU4DsE1iA",
       "duration": "PT36S",
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
+      "views": 652,
+      "likes": 10,
+      "comments": 2
     },
     {
       "id": "H0kbaX3R-N8",
       "posted_at": "2026-12-25T12:11:34Z",
-      "age_h": 4.01,
+      "age_h": 7.99,
       "title": "More People Speak Urdu in India Than in Pakistan #Shorts",
       "url": "https://youtu.be/H0kbaX3R-N8",
       "duration": "PT42S",
       "privacy": "public",
-      "views": 779,
+      "views": 1159,
       "likes": 5,
       "comments": 1
     },
     {
       "id": "VRXqHzsK9Fo",
       "posted_at": "2026-12-25T02:47:52Z",
-      "age_h": 13.4,
+      "age_h": 17.39,
       "title": "Why Most Arabs Can't Understand Moroccan Arabic #Shorts",
       "url": "https://youtu.be/VRXqHzsK9Fo",
       "duration": "PT39S",
       "privacy": "public",
-      "views": 1119,
-      "likes": 16,
-      "comments": 3
+      "views": 1260,
+      "likes": 17,
+      "comments": 5
     },
     {
       "id": "aVypiNj1T_g",
       "posted_at": "2026-12-24T16:11:36Z",
-      "age_h": 24.01,
+      "age_h": 27.99,
       "title": "More Armenians Live Outside Armenia Than In It #Shorts",
       "url": "https://youtu.be/aVypiNj1T_g",
       "duration": "PT33S",
       "privacy": "public",
-      "views": 561,
-      "likes": 5,
-      "comments": 0
+      "views": 577,
+      "likes": 7,
+      "comments": 2
     },
     {
       "id": "ud0Thx9nBoY",
       "posted_at": "2026-12-24T12:11:19Z",
-      "age_h": 28.01,
+      "age_h": 31.99,
       "title": "How Hebrew Came Back From the Dead #Shorts",
       "url": "https://youtu.be/ud0Thx9nBoY",
       "duration": "PT37S",
       "privacy": "public",
-      "views": 1324,
+      "views": 1336,
       "likes": 24,
       "comments": 1
     },
     {
       "id": "MANGFBmHiDo",
       "posted_at": "2026-12-24T02:57:45Z",
-      "age_h": 37.24,
+      "age_h": 41.22,
       "title": "When Italy Was Born, Almost Nobody Spoke Italian #Shorts",
       "url": "https://youtu.be/MANGFBmHiDo",
       "duration": "PT38S",
       "privacy": "public",
-      "views": 1157,
-      "likes": 21,
+      "views": 1160,
+      "likes": 22,
       "comments": 2
     },
     {
       "id": "28JPY3_3IXw",
       "posted_at": "2026-12-23T16:29:19Z",
-      "age_h": 47.71,
+      "age_h": 51.69,
       "title": "Welsh Is the Oldest Language in Britain (Map Explained) #Shorts",
       "url": "https://youtu.be/28JPY3_3IXw",
       "duration": "PT36S",
       "privacy": "public",
-      "views": 1151,
+      "views": 1156,
       "likes": 8,
       "comments": 2
     },
     {
       "id": "vMpQWz4nQjY",
       "posted_at": "2026-12-23T12:11:09Z",
-      "age_h": 52.01,
+      "age_h": 56,
       "title": "Krakatoa: The Loudest Sound in History (1883) #Shorts",
       "url": "https://youtu.be/vMpQWz4nQjY",
       "duration": "PT43S",
@@ -116,7 +116,7 @@
     {
       "id": "QLte6pWW_tk",
       "posted_at": "2026-12-23T03:06:38Z",
-      "age_h": 61.09,
+      "age_h": 65.07,
       "title": "The Man Who Sold the Eiffel Tower Twice #Shorts",
       "url": "https://youtu.be/QLte6pWW_tk",
       "duration": "PT41S",
@@ -128,7 +128,7 @@
     {
       "id": "GBMkJKVnICQ",
       "posted_at": "2026-12-22T16:38:09Z",
-      "age_h": 71.56,
+      "age_h": 75.55,
       "title": "Australia Lost a War to Emus (The Emu War, 1932) #Shorts",
       "url": "https://youtu.be/GBMkJKVnICQ",
       "duration": "PT46S",
@@ -140,31 +140,31 @@
     {
       "id": "66ty50jafzs",
       "posted_at": "2026-12-22T12:11:38Z",
-      "age_h": 76,
+      "age_h": 79.99,
       "title": "Why Is It Called Latin America? (Map Explained) #Shorts",
       "url": "https://youtu.be/66ty50jafzs",
       "duration": "PT44S",
       "privacy": "public",
-      "views": 1097,
+      "views": 1099,
       "likes": 9,
       "comments": 0
     },
     {
       "id": "bKN1j8p6WVw",
       "posted_at": "2026-12-22T00:23:41Z",
-      "age_h": 87.8,
+      "age_h": 91.79,
       "title": "India Is Named After a River in Pakistan (Map Explained) #Shorts",
       "url": "https://youtu.be/bKN1j8p6WVw",
       "duration": "PT37S",
       "privacy": "public",
-      "views": 1226,
-      "likes": 10,
+      "views": 1230,
+      "likes": 11,
       "comments": 0
     },
     {
       "id": "umqK8d7Tktk",
       "posted_at": "2026-12-21T18:51:11Z",
-      "age_h": 93.35,
+      "age_h": 97.33,
       "title": "The Word Slave Comes From Slav (Map Explained) #Shorts",
       "url": "https://youtu.be/umqK8d7Tktk",
       "duration": "PT36S",
@@ -176,7 +176,7 @@
     {
       "id": "gliBaYxuCi8",
       "posted_at": "2026-12-21T12:11:29Z",
-      "age_h": 100.01,
+      "age_h": 103.99,
       "title": "The King Who Crashed the Price of Gold (Mansa Musa, Animated) #Shorts",
       "url": "https://youtu.be/gliBaYxuCi8",
       "duration": "PT45S",
@@ -188,7 +188,7 @@
     {
       "id": "aplu09prnyM",
       "posted_at": "2026-12-21T00:40:09Z",
-      "age_h": 111.53,
+      "age_h": 115.51,
       "title": "The Actress Who Became Empress of Byzantium (Theodora, Animated) #Shorts",
       "url": "https://youtu.be/aplu09prnyM",
       "duration": "PT47S",
@@ -200,7 +200,7 @@
     {
       "id": "nAZePEHOp_c",
       "posted_at": "2026-12-20T16:11:34Z",
-      "age_h": 120.01,
+      "age_h": 123.99,
       "title": "The Ukrainian Slave Who Married the Sultan (Hurrem, Animated) #Shorts",
       "url": "https://youtu.be/nAZePEHOp_c",
       "duration": "PT53S",
@@ -212,7 +212,7 @@
     {
       "id": "bNmFDk9dGco",
       "posted_at": "2026-12-20T12:11:26Z",
-      "age_h": 124.01,
+      "age_h": 127.99,
       "title": "From Floating Brothel to Pirate Queen (Zheng Yi Sao, Animated) #Shorts",
       "url": "https://youtu.be/bNmFDk9dGco",
       "duration": "PT51S",
@@ -224,7 +224,7 @@
     {
       "id": "QaCNhC88A-A",
       "posted_at": "2026-12-20T02:45:10Z",
-      "age_h": 133.45,
+      "age_h": 137.43,
       "title": "The Concubine Who Became Emperor of China (Wu Zetian, Animated) #Shorts",
       "url": "https://youtu.be/QaCNhC88A-A",
       "duration": "PT53S",
@@ -236,7 +236,7 @@
     {
       "id": "fsT8GAdCA-c",
       "posted_at": "2026-12-19T16:11:46Z",
-      "age_h": 144,
+      "age_h": 147.99,
       "title": "India Has More English Speakers Than Britain (Map Explained) #Shorts",
       "url": "https://youtu.be/fsT8GAdCA-c",
       "duration": "PT46S",
@@ -248,7 +248,7 @@
     {
       "id": "kXy4i0vn8dc",
       "posted_at": "2026-12-19T12:11:37Z",
-      "age_h": 148.01,
+      "age_h": 151.99,
       "title": "There Are More Lebanese in Brazil Than in Lebanon (Map Explained) #Shorts",
       "url": "https://youtu.be/kXy4i0vn8dc",
       "duration": "PT55S",
@@ -260,7 +260,7 @@
     {
       "id": "0L05WRZANgM",
       "posted_at": "2026-12-19T00:56:14Z",
-      "age_h": 159.26,
+      "age_h": 163.25,
       "title": "Scots Is a Language, Not an Accent (Map Explained) #Shorts",
       "url": "https://youtu.be/0L05WRZANgM",
       "duration": "PT51S",
@@ -272,7 +272,7 @@
     {
       "id": "JZYLdc-SOog",
       "posted_at": "2026-12-18T19:36:23Z",
-      "age_h": 164.59,
+      "age_h": 168.58,
       "title": "Icelanders Can Read 800-Year-Old Books (Map Explained) #Shorts",
       "url": "https://youtu.be/JZYLdc-SOog",
       "duration": "PT49S",
@@ -284,19 +284,19 @@
     {
       "id": "Ua0yq8s0dH8",
       "posted_at": "2026-12-18T12:11:33Z",
-      "age_h": 172.01,
+      "age_h": 175.99,
       "title": "Why Every Arab Understands Egyptian Arabic (Map Explained) #Shorts",
       "url": "https://youtu.be/Ua0yq8s0dH8",
       "duration": "PT47S",
       "privacy": "public",
-      "views": 48157,
-      "likes": 946,
-      "comments": 276
+      "views": 48909,
+      "likes": 957,
+      "comments": 280
     },
     {
       "id": "dCpDMRn-7GY",
       "posted_at": "2026-12-18T01:24:22Z",
-      "age_h": 182.79,
+      "age_h": 186.78,
       "title": "Thai and Lao Are Almost the Same Language (Map Explained) #Shorts",
       "url": "https://youtu.be/dCpDMRn-7GY",
       "duration": "PT50S",
@@ -308,7 +308,7 @@
     {
       "id": "jjfucFSOqdQ",
       "posted_at": "2026-12-17T19:38:19Z",
-      "age_h": 188.56,
+      "age_h": 192.54,
       "title": "Bangladesh Began With a Fight Over a Language (Map Explained) #Shorts",
       "url": "https://youtu.be/jjfucFSOqdQ",
       "duration": "PT52S",
@@ -320,7 +320,7 @@
     {
       "id": "TolAuw5M3YM",
       "posted_at": "2026-12-17T12:11:16Z",
-      "age_h": 196.01,
+      "age_h": 200,
       "title": "Afghanistan Has More Tajiks Than Tajikistan (Map Explained) #Shorts",
       "url": "https://youtu.be/TolAuw5M3YM",
       "duration": "PT47S",
@@ -332,7 +332,7 @@
     {
       "id": "8EqUqHPTZQI",
       "posted_at": "2026-12-16T16:11:30Z",
-      "age_h": 216.01,
+      "age_h": 219.99,
       "title": "Some Families Still Speak the Spanish of 1492 (Map Explained) #Shorts",
       "url": "https://youtu.be/8EqUqHPTZQI",
       "duration": "PT59S",
@@ -344,7 +344,7 @@
     {
       "id": "kiMKKRa94aQ",
       "posted_at": "2026-12-16T08:29:17Z",
-      "age_h": 223.71,
+      "age_h": 227.7,
       "title": "Basque Has No Relatives At All (Map Explained) #Shorts",
       "url": "https://youtu.be/kiMKKRa94aQ",
       "duration": "PT47S",
@@ -356,7 +356,7 @@
     {
       "id": "txUXJkK_Roc",
       "posted_at": "2026-12-16T04:15:47Z",
-      "age_h": 227.94,
+      "age_h": 231.92,
       "title": "Papua New Guinea Has 840 Languages (Map Explained) #Shorts",
       "url": "https://youtu.be/txUXJkK_Roc",
       "duration": "PT44S",
@@ -368,7 +368,7 @@
     {
       "id": "twzi3NpDrmE",
       "posted_at": "2026-12-15T16:11:07Z",
-      "age_h": 240.01,
+      "age_h": 244,
       "title": "Haitian Creole Isn't French (Map Explained) #Shorts",
       "url": "https://youtu.be/twzi3NpDrmE",
       "duration": "PT44S",
