@@ -1,6 +1,6 @@
 {
   "platform": "youtube",
-  "generated_at": "2027-01-01T21:38:37.128Z",
+  "generated_at": "2027-01-01T23:28:17.977Z",
   "channel": {
     "id": "UCQl8tsRC_XygaNg8Cbu6YWg",
     "title": "Lost Empires",
@@ -11,16 +11,16 @@
   "analytics_28d": null,
   "totals": {
     "videos": 30,
-    "views": 29739,
-    "likes": 354,
-    "comments": 64,
-    "like_rate": 1.19
+    "views": 29976,
+    "likes": 355,
+    "comments": 65,
+    "like_rate": 1.18
   },
   "videos": [
     {
       "id": "6xMygqFpZzQ",
       "posted_at": "2027-01-01T17:16:42Z",
-      "age_h": 4.37,
+      "age_h": 6.19,
       "title": "Most Iraqis Are Babylonians, Not Arabs #Shorts",
       "url": "https://youtu.be/6xMygqFpZzQ",
       "duration": "PT1M4S",
@@ -32,91 +32,91 @@
     {
       "id": "kziBTA6Y_kc",
       "posted_at": "2027-01-01T12:11:28Z",
-      "age_h": 9.45,
+      "age_h": 11.28,
       "title": "Gujarati Is Hindi Without the Line #Shorts",
       "url": "https://youtu.be/kziBTA6Y_kc",
       "duration": "PT48S",
       "privacy": "public",
-      "views": 1028,
+      "views": 1084,
       "likes": 11,
       "comments": 0
     },
     {
       "id": "69CiLd7gplg",
       "posted_at": "2027-01-01T03:55:21Z",
-      "age_h": 17.72,
+      "age_h": 19.55,
       "title": "Korean and Japanese Are Built the Same Way #Shorts",
       "url": "https://youtu.be/69CiLd7gplg",
       "duration": "PT53S",
       "privacy": "public",
-      "views": 1239,
+      "views": 1241,
       "likes": 26,
       "comments": 4
     },
     {
       "id": "gcq-Pko5luo",
       "posted_at": "2026-12-31T23:31:46Z",
-      "age_h": 22.11,
-      "title": "Vikings Were Cleaner Than the English (An English Monk Complained)",
+      "age_h": 23.94,
+      "title": "Why English Women Preferred Viking Men",
       "url": "https://youtu.be/gcq-Pko5luo",
       "duration": "PT4M31S",
       "privacy": "public",
-      "views": 5,
-      "likes": 0,
-      "comments": 2
+      "views": 7,
+      "likes": 1,
+      "comments": 3
     },
     {
       "id": "C4p-SXbMvSY",
       "posted_at": "2026-12-31T17:06:19Z",
-      "age_h": 28.54,
+      "age_h": 30.37,
       "title": "Tamil and Malayalam Were Once One Language #Shorts",
       "url": "https://youtu.be/C4p-SXbMvSY",
       "duration": "PT48S",
       "privacy": "public",
-      "views": 1383,
+      "views": 1426,
       "likes": 18,
       "comments": 3
     },
     {
       "id": "xDPcWDhnkHI",
       "posted_at": "2026-12-31T12:11:53Z",
-      "age_h": 33.45,
+      "age_h": 35.27,
       "title": "Spanish and Italian Speakers Understand Each Other #Shorts",
       "url": "https://youtu.be/xDPcWDhnkHI",
       "duration": "PT52S",
       "privacy": "public",
-      "views": 1281,
+      "views": 1293,
       "likes": 23,
       "comments": 4
     },
     {
       "id": "aGh5iQt_V3M",
       "posted_at": "2026-12-31T03:50:22Z",
-      "age_h": 41.8,
+      "age_h": 43.63,
       "title": "Irish and Scottish Gaelic Speakers Can Understand Each Other #Shorts",
       "url": "https://youtu.be/aGh5iQt_V3M",
       "duration": "PT47S",
       "privacy": "public",
-      "views": 1348,
+      "views": 1463,
       "likes": 24,
       "comments": 3
     },
     {
       "id": "vD636Yo2xJo",
       "posted_at": "2026-12-30T16:11:29Z",
-      "age_h": 53.45,
+      "age_h": 55.28,
       "title": "Uzbek and Uyghur Are Almost the Same Language #Shorts",
       "url": "https://youtu.be/vD636Yo2xJo",
       "duration": "PT43S",
       "privacy": "public",
-      "views": 942,
+      "views": 949,
       "likes": 8,
       "comments": 3
     },
     {
       "id": "VO27EdygMiw",
       "posted_at": "2026-12-30T12:11:22Z",
-      "age_h": 57.45,
+      "age_h": 59.28,
       "title": "Taiwanese Isn't Mandarin: The Hokkien Language Explained #Shorts",
       "url": "https://youtu.be/VO27EdygMiw",
       "duration": "PT46S",
@@ -128,7 +128,7 @@
     {
       "id": "ASRWhFRdA5U",
       "posted_at": "2026-12-30T03:38:03Z",
-      "age_h": 66.01,
+      "age_h": 67.84,
       "title": "Why There Are More Indians in the UAE Than Emiratis #Shorts",
       "url": "https://youtu.be/ASRWhFRdA5U",
       "duration": "PT42S",
@@ -140,7 +140,7 @@
     {
       "id": "2T_rVzl5vSw",
       "posted_at": "2026-12-29T17:06:42Z",
-      "age_h": 76.53,
+      "age_h": 78.36,
       "title": "Count to Three in Maltese and Every Arab Understands #Shorts",
       "url": "https://youtu.be/2T_rVzl5vSw",
       "duration": "PT42S",
@@ -152,7 +152,7 @@
     {
       "id": "NEBNDqyvdB0",
       "posted_at": "2026-12-29T12:11:37Z",
-      "age_h": 81.45,
+      "age_h": 83.28,
       "title": "For 100 Years, Spanish Was Written in Arabic Letters #Shorts",
       "url": "https://youtu.be/NEBNDqyvdB0",
       "duration": "PT47S",
@@ -164,7 +164,7 @@
     {
       "id": "74rFAS8R9GI",
       "posted_at": "2026-12-29T00:08:09Z",
-      "age_h": 93.51,
+      "age_h": 95.34,
       "title": "The Christian King of Sicily Who Ruled in Arabic #Shorts",
       "url": "https://youtu.be/74rFAS8R9GI",
       "duration": "PT43S",
@@ -176,7 +176,7 @@
     {
       "id": "2g7EYepe9CQ",
       "posted_at": "2026-12-28T16:11:30Z",
-      "age_h": 101.45,
+      "age_h": 103.28,
       "title": "Two Congos, One Language: Why Kinshasa and Brazzaville Speak Lingala #Shorts",
       "url": "https://youtu.be/2g7EYepe9CQ",
       "duration": "PT43S",
@@ -188,7 +188,7 @@
     {
       "id": "FdDE4BxZvDU",
       "posted_at": "2026-12-28T12:11:17Z",
-      "age_h": 105.46,
+      "age_h": 107.28,
       "title": "Why Nepalis Understand Hindi but Indians Can't Understand Nepali #Shorts",
       "url": "https://youtu.be/FdDE4BxZvDU",
       "duration": "PT44S",
@@ -200,7 +200,7 @@
     {
       "id": "uuBRe-Rv2I8",
       "posted_at": "2026-12-28T02:04:04Z",
-      "age_h": 115.58,
+      "age_h": 117.4,
       "title": "Spanish Has 4,000 Words From Arabic #Shorts",
       "url": "https://youtu.be/uuBRe-Rv2I8",
       "duration": "PT41S",
@@ -212,7 +212,7 @@
     {
       "id": "sRD2v-JCs5Q",
       "posted_at": "2026-12-27T19:31:29Z",
-      "age_h": 122.12,
+      "age_h": 123.95,
       "title": "Greenland's Language Is Closer to Canada's Than Denmark's #Shorts",
       "url": "https://youtu.be/sRD2v-JCs5Q",
       "duration": "PT41S",
@@ -224,7 +224,7 @@
     {
       "id": "iQdUS-28aJo",
       "posted_at": "2026-12-27T12:11:48Z",
-      "age_h": 129.45,
+      "age_h": 131.27,
       "title": "Why Serbs, Greeks and Bulgarians Use the Same Turkish Words #Shorts",
       "url": "https://youtu.be/iQdUS-28aJo",
       "duration": "PT44S",
@@ -236,7 +236,7 @@
     {
       "id": "Fprvck989W8",
       "posted_at": "2026-12-27T01:02:12Z",
-      "age_h": 140.61,
+      "age_h": 142.43,
       "title": "Why Moldova Called Its Language Moldovan for 83 Years #Shorts",
       "url": "https://youtu.be/Fprvck989W8",
       "duration": "PT43S",
@@ -248,7 +248,7 @@
     {
       "id": "uT-qCRGzfo4",
       "posted_at": "2026-12-26T19:20:07Z",
-      "age_h": 146.31,
+      "age_h": 148.14,
       "title": "Portuguese Was Born in Spain: The Galician Language #Shorts",
       "url": "https://youtu.be/uT-qCRGzfo4",
       "duration": "PT40S",
@@ -260,7 +260,7 @@
     {
       "id": "jdBMEd0T2Gw",
       "posted_at": "2026-12-26T12:11:32Z",
-      "age_h": 153.45,
+      "age_h": 155.28,
       "title": "Why Most Albanians Live Outside Albania #Shorts",
       "url": "https://youtu.be/jdBMEd0T2Gw",
       "duration": "PT41S",
@@ -272,7 +272,7 @@
     {
       "id": "dGSiPgxOtKc",
       "posted_at": "2026-12-26T02:40:08Z",
-      "age_h": 162.97,
+      "age_h": 164.8,
       "title": "Zulu and Xhosa Speakers Can Understand Each Other #Shorts",
       "url": "https://youtu.be/dGSiPgxOtKc",
       "duration": "PT39S",
@@ -284,7 +284,7 @@
     {
       "id": "_SeU4DsE1iA",
       "posted_at": "2026-12-25T16:11:37Z",
-      "age_h": 173.45,
+      "age_h": 175.28,
       "title": "Ethiopia's Language Is a Cousin of Hebrew and Arabic #Shorts",
       "url": "https://youtu.be/_SeU4DsE1iA",
       "duration": "PT36S",
@@ -296,7 +296,7 @@
     {
       "id": "H0kbaX3R-N8",
       "posted_at": "2026-12-25T12:11:34Z",
-      "age_h": 177.45,
+      "age_h": 179.28,
       "title": "More People Speak Urdu in India Than in Pakistan #Shorts",
       "url": "https://youtu.be/H0kbaX3R-N8",
       "duration": "PT42S",
@@ -308,7 +308,7 @@
     {
       "id": "VRXqHzsK9Fo",
       "posted_at": "2026-12-25T02:47:52Z",
-      "age_h": 186.85,
+      "age_h": 188.67,
       "title": "Why Most Arabs Can't Understand Moroccan Arabic #Shorts",
       "url": "https://youtu.be/VRXqHzsK9Fo",
       "duration": "PT39S",
@@ -320,7 +320,7 @@
     {
       "id": "aVypiNj1T_g",
       "posted_at": "2026-12-24T16:11:36Z",
-      "age_h": 197.45,
+      "age_h": 199.28,
       "title": "More Armenians Live Outside Armenia Than In It #Shorts",
       "url": "https://youtu.be/aVypiNj1T_g",
       "duration": "PT33S",
@@ -332,7 +332,7 @@
     {
       "id": "ud0Thx9nBoY",
       "posted_at": "2026-12-24T12:11:19Z",
-      "age_h": 201.46,
+      "age_h": 203.28,
       "title": "How Hebrew Came Back From the Dead #Shorts",
       "url": "https://youtu.be/ud0Thx9nBoY",
       "duration": "PT37S",
@@ -344,7 +344,7 @@
     {
       "id": "MANGFBmHiDo",
       "posted_at": "2026-12-24T02:57:45Z",
-      "age_h": 210.68,
+      "age_h": 212.51,
       "title": "When Italy Was Born, Almost Nobody Spoke Italian #Shorts",
       "url": "https://youtu.be/MANGFBmHiDo",
       "duration": "PT38S",
@@ -356,7 +356,7 @@
     {
       "id": "28JPY3_3IXw",
       "posted_at": "2026-12-23T16:29:19Z",
-      "age_h": 221.16,
+      "age_h": 222.98,
       "title": "Welsh Is the Oldest Language in Britain (Map Explained) #Shorts",
       "url": "https://youtu.be/28JPY3_3IXw",
       "duration": "PT36S",
@@ -368,7 +368,7 @@
     {
       "id": "vMpQWz4nQjY",
       "posted_at": "2026-12-23T12:11:09Z",
-      "age_h": 225.46,
+      "age_h": 227.29,
       "title": "Krakatoa: The Loudest Sound in History (1883) #Shorts",
       "url": "https://youtu.be/vMpQWz4nQjY",
       "duration": "PT43S",
